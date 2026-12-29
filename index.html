@@ -1,761 +1,397 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>thirunal kumar</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo1.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thirunal Kumar</title>
+<meta name="claude:search" content="Personal website for M. Thirunal Kumar, founder of SM Digital Network, from Manamadurai, Tamil Nadu. Bright single-page layout with a huge animated name, a floating profile window, scrolling service strip, project cards, six skill cards for fibre, CCTV, networking, CATV and computer work, an education timeline and a contact form. Looks like a personal brand or resume site.">
+<meta name="description" content="Thirunal Kumar – FTTH, ONT/OLT, CCTV, networking, CATV and computer services from Manamadurai, Tamil Nadu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: bright editorial portfolio. Giant wide-set name, floating code window, one indigo accent with a teal spark. */
+:root{--bg:#f1f2f7;--ink:#12131a;--mute:#5b5f73;--line:#dcdfeb;--card:#fff;--ind:#4f46ff;--teal:#00c2a8;--pink:#ff5d8f;--disp:"Unbounded","Manrope",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--disp);text-wrap:balance;letter-spacing:-.03em;line-height:1.05}
+:focus-visible{outline:3px solid var(--ind);outline-offset:3px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:99px;font-weight:700;font-size:.95rem;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:inherit;transition:transform .2s,background .25s,color .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:var(--ink);color:#fff;box-shadow:6px 6px 0 var(--ind)}
+.btn.p:hover{box-shadow:9px 9px 0 var(--ind)}
+.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid var(--ind);border-radius:50%;pointer-events:none;z-index:95;opacity:0;transition:width .25s,height .25s,margin .25s,background .25s,opacity .3s}
+#cur.on{opacity:.9}#cur.big{width:60px;height:60px;margin:-30px 0 0 -30px;background:rgba(79,70,255,.12)}
+.rv{transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.hid{opacity:0;transform:translateY(28px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv.hid{opacity:1;transform:none}}
+</style>
 </head>
-
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Thirunal kumar" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Thirunal kumar">M.Thirunal kumar</h1>
-
-          <p class="title">Web developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:thirunalkumar121@gmail.com" class="contact-link">thirunalkumar121@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+916381681334" class="contact-link">+91 (638) 168-1334</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="2004-03-30">Mar 30, 2004</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Manamadurai, Tamilnadu, INDAI</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.facebook.com/profile.php?id=100082227086789&mibextid=ZbWKwL" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://twitter.com/thirunal_kumar?t=XR4EYpsk9cKUEhxHDxaq5w&s=09" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/mr_tk_67/" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://api.whatsapp.com/send?phone=91+6381681334&text=welcome%20friend's" class="social-link">
-              <ion-icon name="logo-whatsapp"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.snapchat.com/add/thirukmp?share_id=7UZpqOgxDXA&locale=en-GB" class="social-link">
-              <ion-icon name="logo-snapchat"></ion-icon>
-            </a>
-          </li>
-
-           <li class="social-item">
-            <a href="https://github.com/Thirunal" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-          
-
-       
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm Creating UI/UX Designer, Front-and Developer  and  etc......
-          </p>
-
-          <p>
-            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web design</h4>
-
-                <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
-                <p class="service-item-text">
-                  High-quality development of sites at the professional level.
-                </p>
-              </div>
-
-            </li>
-
-           
-
-            
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Team</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-           
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Sabarish kumar" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Sabarish kumar</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    He is the best in my team in building UI/UX designer and he has designed many websites.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Senthil kumar" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Senthil kumar</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    He is the best of my team in front  and development building and he has created many websites.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="prasanna kumar" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>prasanna kumar</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Back and development and database work well and best in my team..
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Sabarish kumar" width="80" data-modal-img>
-              </figure>
-
-              
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Sabarish kumar</h4>
-
-              <time datetime="2021-06-14"></time>
-
-              <div data-modal-text>
-                <p>
-                  He is the best in my team in building UI/UX designer and he has designed many websites.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-          <!--
-          - photo
-        -->
-
-        <section class="Photo">
-
-          <h3 class="h3 Photo-title"></h3>
-
-          <ul class="Photo-list has-scrollbar">
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-
-        <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-      
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Alagappa University</h4>
-
-              <span></span>
-
-              <p class="timeline-text">
-                  B.A History.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Tamilnadu Government Polytechnic College</h4>
-
-              <span></span>
-
-              <p class="timeline-text">
-                  Computer Science Engineering Diploma..
-              </p>
-
-            </li>
-
-         
-
-          </ol>
-
-        </section>
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">My using Application</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designing</h4>
-
-              <span></span>
-
-              <p class="timeline-text">
-                Adobe indesign, Figma, Adobe Photohop.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web development</h4>
-
-              <span></span>
-
-              <p class="timeline-text">
-                Html, Css, Java, Javascript, Bootstrap, Python, React.js, JQuery, Php, .
-              </p>
-
-            </li>
-
-            
-
-          </ol>
-
-        </section>
-
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-           
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Web development</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-         
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Upcoming Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-          
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-           
-           
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.jpeg" alt="Thiruvettai FASTag Service" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Thiruvettai FASTag Service</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="design" data-page="design">
-
-        <header>
-          <h2 class="h2 article-title"></h2>
-        </header>
-
-        <section class="design-posts">
-
-          <ul class="design-posts-list">
-
-          
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62927.80792678831!2d78.42654629013492!3d9.682064975734969!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b011d2cdcb71a97%3A0xd50933a9bc93511c!2sManamadurai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1672817838612!5m2!1sen!2sin" 
-            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form  id="[data-form]"  action="https://formspree.io/f/xgebelya"
-          method="POST" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="name" class="form-input" placeholder="name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-          <p id="my-form-status"></p>
-
-        </section>
-
-      </article>
-
-    </div>
-
-  </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-  <script src="./assets/js/script1.js"></script>
-
-  
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+<style>
+.nav{position:fixed;top:14px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 14px;pointer-events:none}
+.pill{pointer-events:auto;display:flex;align-items:center;gap:6px;padding:7px 8px 7px 18px;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:99px;box-shadow:0 14px 30px -18px rgba(18,19,26,.4)}
+.pill .lg{font-family:var(--disp);font-weight:900;font-size:1rem;margin-right:10px;display:flex;align-items:center;gap:8px}
+.pill .lg i{width:10px;height:10px;border-radius:50%;background:var(--teal);animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.pill a.l{padding:9px 14px;border-radius:99px;font-size:.88rem;font-weight:700;color:#3a3e52;transition:background .2s,color .2s}
+.pill a.l:hover{background:var(--bg)}
+.pill a.l.on{background:var(--ink);color:#fff}
+.pill a.hire{padding:10px 18px;border-radius:99px;background:var(--ind);color:#fff;font-size:.88rem;font-weight:700;margin-left:4px}
+@media (max-width:760px){.pill a.l{display:none}.pill a.l.keep{display:block}.pill .lg{margin-right:6px}}
+</style>
+<div id="prog" style="position:fixed;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,#4f46ff,#00c2a8);z-index:90"></div>
+<div id="cur" aria-hidden="true"></div>
+<nav class="nav"><div class="pill">
+ <a href="#top" class="lg"><i></i>TK</a>
+ <a href="#about" class="l">About</a>
+ <a href="#work" class="l keep">Work</a>
+ <a href="#skills" class="l">Skills</a>
+ <a href="#journey" class="l">Journey</a>
+ <a href="#contact" class="hire">Hire me</a>
+</div></nav>
+
+<style>
+.hero{position:relative;padding:150px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(18,19,26,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(18,19,26,.05) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%)}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(79,70,255,.28),transparent 65%);left:0;top:0;transform:translate(var(--gx,60vw),var(--gy,10vh));pointer-events:none;transition:transform .25s ease-out}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hi{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.85rem;font-weight:600;color:var(--ind);background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:99px}
+.hi b{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(0,194,168,.25)}
+.hero h1{font-size:clamp(2.5rem,6.4vw,5.6rem);font-weight:900;margin:22px 0 20px;letter-spacing:-.045em}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 span>em{display:block;font-style:normal}
+.hero h1 b{display:inline-block;font-weight:inherit;animation:rise .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*70ms + 100ms)}
+.hero h1 span:nth-child(2) b{animation-delay:calc(var(--i)*70ms + 650ms)}
+.hero h1 span:nth-child(2)>em{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.hero h1 span:nth-child(2):hover>em{color:var(--ind);-webkit-text-stroke:2px var(--ind)}
+@keyframes rise{from{transform:translateY(110%)}}
+.role{font-size:1.2rem;font-weight:600;max-width:520px;color:#2d3045}
+.role b{color:var(--ind)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px}
+.meta span{font-family:var(--mono);font-size:.8rem;font-weight:600;background:#fff;border:1px solid var(--line);padding:7px 13px;border-radius:10px;color:#3a3e52}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.heroL>*{animation:fadeup .8s ease-out both}
+.heroL>*:nth-child(1){animation-delay:.02s}.heroL>*:nth-child(3){animation-delay:.3s}.heroL>*:nth-child(4){animation-delay:.4s}.heroL>*:nth-child(5){animation-delay:.5s}.heroL>*:nth-child(6){animation-delay:.6s}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}}
+.codew{position:relative;animation:fadeup 1s .3s ease-out both}
+.win{background:#16172a;border-radius:22px;box-shadow:0 40px 70px -30px rgba(18,19,26,.6),12px 12px 0 var(--ind);overflow:hidden;transform:rotate(1.5deg);transition:transform .4s}
+.win:hover{transform:rotate(0)}
+.win .bar{display:flex;gap:7px;align-items:center;padding:14px 16px;background:#1f2040}
+.win .bar i{display:block;width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.win .bar i:nth-child(2){background:#febc2e}.win .bar i:nth-child(3){background:#28c840}
+.win .bar em{margin-left:auto;font-family:var(--mono);font-size:.72rem;color:#8e92b8;font-style:normal}
+.win pre{padding:22px 22px 26px;font-family:var(--mono);font-size:.82rem;line-height:1.85;color:#cfd2ee;white-space:pre-wrap}
+.win pre div{animation:ln .5s ease-out both}
+.win pre div:nth-child(1){animation-delay:.6s}.win pre div:nth-child(2){animation-delay:.8s}.win pre div:nth-child(3){animation-delay:1s}.win pre div:nth-child(4){animation-delay:1.2s}.win pre div:nth-child(5){animation-delay:1.4s}.win pre div:nth-child(6){animation-delay:1.6s}.win pre div:nth-child(7){animation-delay:1.8s}.win pre div:nth-child(8){animation-delay:2s}
+@keyframes ln{from{opacity:0;transform:translateX(-14px)}}
+.sy-k{color:#ff7ab2}.sy-s{color:#7ee7c7}.sy-f{color:#8fb4ff}.sy-c{color:#7a7fa8}
+.cur{display:inline-block;width:8px;height:1em;background:var(--teal);vertical-align:-2px;animation:blink 1s steps(2) infinite}
+.chip{position:absolute;display:flex;align-items:center;gap:8px;padding:9px 15px;background:#fff;border:2px solid var(--ink);border-radius:99px;font-weight:800;font-size:.82rem;box-shadow:4px 4px 0 var(--ink);animation:bob 5s ease-in-out infinite}
+.chip i{width:9px;height:9px;border-radius:50%}
+.chip.a{left:-28px;top:-18px}.chip.a i{background:var(--pink)}
+.chip.b{right:-14px;bottom:42px;animation-delay:-2s}.chip.b i{background:var(--teal)}
+.chip.c{left:24px;bottom:-24px;animation-delay:-3.5s}.chip.c i{background:var(--ind)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media (max-width:920px){.hero .wrap{grid-template-columns:1fr}.hero{padding:120px 0 70px}.chip.a{left:6px}.chip.b{right:6px}}
+</style>
+<section class="hero" id="top">
+ <div class="glow" id="glow"></div>
+ <div class="wrap">
+  <div class="heroL">
+   <span class="hi"><b></b>Available for new projects</span>
+   <h1><span><em aria-label="THIRUNAL"><b style="--i:0">T</b><b style="--i:1">H</b><b style="--i:2">I</b><b style="--i:3">R</b><b style="--i:4">U</b><b style="--i:5">N</b><b style="--i:6">A</b><b style="--i:7">L</b></em></span><span><em aria-label="KUMAR."><b style="--i:0">K</b><b style="--i:1">U</b><b style="--i:2">M</b><b style="--i:3">A</b><b style="--i:4">R</b><b style="--i:5">.</b></em></span></h1>
+   <p class="role">I'm <b>M. Thirunal Kumar</b>, founder of SM Digital Network. I install and fix fibre, CCTV, networks, CATV and computers for homes and businesses.</p>
+   <div class="meta"><span>Founder, SM Digital Network</span><span>FTTH · CCTV · CATV</span><span>Manamadurai, India</span></div>
+   <div class="cta">
+    <a href="#work" class="btn p">See my work <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="#contact" class="btn">Let's talk</a>
+   </div>
+  </div>
+  <div class="codew" aria-hidden="true">
+   <div class="win">
+    <div class="bar"><i></i><i></i><i></i><em>thirunal.js</em></div>
+    <pre><div><span class="sy-k">const</span> <span class="sy-f">thirunal</span> = {</div><div>  role: <span class="sy-s">"Founder"</span>,</div><div>  company: <span class="sy-s">"SM Digital Network"</span>,</div><div>  services: [<span class="sy-s">"FTTH"</span>, <span class="sy-s">"CCTV"</span>, <span class="sy-s">"CATV"</span>],</div><div>  base: <span class="sy-s">"Manamadurai, India"</span>,</div><div>  available: <span class="sy-k">true</span></div><div>};</div><div><span class="sy-c">// let's get you connected</span> <span class="cur"></span></div></pre>
+   </div>
+   <div class="chip a"><i></i>FTTH</div>
+   <div class="chip b"><i></i>CCTV</div>
+   <div class="chip c"><i></i>CATV &amp; Networking</div>
+  </div>
+ </div>
+</section>
+
+<style>
+.mq{background:var(--ink);color:#fff;overflow:hidden;border-block:2px solid var(--ink);transform:rotate(-1.2deg);margin:10px -20px 0;position:relative;z-index:2}
+.mq div{display:flex;width:max-content;animation:mq 34s linear infinite}
+.mq:hover div{animation-play-state:paused}
+.mq span{font-family:var(--disp);font-weight:900;font-size:clamp(1.3rem,3vw,2rem);padding:20px 26px;white-space:nowrap;display:inline-flex;align-items:center;gap:26px}
+.mq span::after{content:"✦";color:var(--teal);font-size:.8em}
+.mq span:nth-child(3n){color:transparent;-webkit-text-stroke:1.5px #fff}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-label="Services"><div id="mq">
+ <span>FTTH</span><span>ONT / OLT</span><span>CCTV</span><span>Networking</span><span>CATV</span><span>RF Cable</span><span>PC &amp; Laptop</span>
+</div></div>
+
+<style>
+section.s{padding:110px 0}
+.hd{margin-bottom:46px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.hd small{display:block;font-family:var(--mono);font-weight:600;font-size:.82rem;color:var(--ind);margin-bottom:12px}
+.hd h2{font-size:clamp(1.9rem,4.4vw,3.2rem);font-weight:900;max-width:720px}
+.hd h2::after{content:"";display:block;height:7px;width:72px;border-radius:4px;background:linear-gradient(90deg,var(--ind),var(--teal));margin-top:16px;transition:width 1s cubic-bezier(.3,.8,.2,1) .25s}
+.hd.hid h2::after{width:0}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.ab p{font-size:1.1rem;color:#33374c;margin-bottom:18px}
+.ab p strong{color:var(--ink)}
+.svc{display:grid;gap:16px}
+.sv{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:28px 28px 28px 90px;transition:transform .25s,box-shadow .25s}
+.sv:hover{transform:translate(-5px,-5px);box-shadow:8px 8px 0 var(--ind)}
+.sv i{position:absolute;left:24px;top:26px;width:46px;height:46px;border-radius:14px;background:var(--ind);display:grid;place-items:center}
+.sv:nth-child(2) i{background:var(--teal)}
+.sv svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sv h3{font-size:1.15rem;margin-bottom:6px}
+.sv p{font-size:.96rem;color:var(--mute);margin:0}
+@media (max-width:900px){.ab{grid-template-columns:1fr;gap:34px}}
+</style>
+<section class="s" id="about"><div class="wrap">
+ <div class="hd rv"><div><small>01 / about</small><h2>Neat work. Tested. Reliable.</h2></div></div>
+ <div class="ab">
+  <div class="rv">
+   <p>I'm the founder of <strong>SM Digital Network</strong>. My job is to set up your internet, cameras, TV and computers so they work well, are simple to use and keep working.</p>
+   <p>Every job ends with a clean, tested result and a quick walk-through. My aim is to give you <strong>reliable connectivity and honest service</strong> from the first visit.</p>
+  </div>
+  <div class="svc">
+   <div class="sv rv"><i><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></i><h3>Connectivity</h3><p>Fibre broadband, ONT/OLT setup, networking and Wi-Fi for homes and businesses.</p></div>
+   <div class="sv rv"><i><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></i><h3>Security, TV &amp; IT</h3><p>CCTV cameras, CATV and RF cabling, and computer hardware and software support.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.vn{display:grid;grid-template-columns:1.05fr 1fr;background:var(--card);border:2px solid var(--ink);border-radius:30px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.vn:hover{transform:translate(-6px,-6px);box-shadow:12px 12px 0 var(--ind)}
+.vart{position:relative;min-height:340px;background:linear-gradient(135deg,#12131a,#2b2d6e);overflow:hidden}
+.vart::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.2) 2px,transparent 2px);background-size:26px 26px}
+.vart::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;left:-60px;top:20px;background:radial-gradient(circle,rgba(0,194,168,.45),transparent 65%);animation:dr2 8s ease-in-out infinite alternate}
+@keyframes dr2{to{transform:translate(70px,40px)}}
+.vart svg{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.vf{stroke-dasharray:3 16;stroke-linecap:round;animation:vf 1s linear infinite}
+@keyframes vf{to{stroke-dashoffset:-19}}
+.vr{transform-box:fill-box;transform-origin:center;animation:vr 2.4s ease-out infinite}
+@keyframes vr{from{transform:scale(1);opacity:.8}to{transform:scale(3);opacity:0}}
+.vb{animation:vb 4.5s ease-in-out infinite}.vb2{animation-delay:-1.5s}.vb3{animation-delay:-3s}
+@keyframes vb{50%{transform:translateY(-7px)}}
+.vled{animation:blink 1.3s infinite}
+.vbody{padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.vbody h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.vbody p{color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-family:var(--mono);font-weight:600;font-size:.8rem;padding:6px 12px;border-radius:9px;background:var(--bg);border:1px solid var(--line)}
+.vbody .btn{align-self:flex-start;margin-top:6px}
+.cat{display:inline-block;align-self:flex-start;font-family:var(--mono);font-size:.74rem;font-weight:600;padding:5px 11px;border-radius:8px;background:var(--bg);border:1px solid var(--line);color:#3a3e52}
+@media (max-width:860px){.vn{grid-template-columns:1fr}.vart{min-height:260px}.vbody{padding:30px 24px}}
+</style>
+<section class="s" id="work" style="padding-top:60px"><div class="wrap">
+ <div class="hd rv"><div><small>02 / work</small><h2>My venture</h2></div></div>
+ <a class="vn rv" href="#contact">
+  <div class="vart"><svg viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+   <defs><linearGradient id="vg" x1="0" x2="1"><stop offset="0" stop-color="#4f46ff"/><stop offset="1" stop-color="#00c2a8"/></linearGradient></defs>
+   <g stroke="url(#vg)" stroke-width="6" stroke-linecap="round"><path d="M0 160 H84"/><path d="M136 160 C226 160 236 70 326 70"/><path d="M136 160 H326"/><path d="M136 160 C226 160 236 250 326 250"/></g>
+   <g stroke="#fff" stroke-width="3" class="vf"><path d="M0 160 H84"/><path d="M136 160 C226 160 236 70 326 70"/><path d="M136 160 H326"/><path d="M136 160 C226 160 236 250 326 250"/></g>
+   <circle class="vr" cx="110" cy="160" r="26" stroke="#00c2a8" stroke-width="3"/>
+   <circle cx="110" cy="160" r="26" fill="#12131a" stroke="url(#vg)" stroke-width="4"/><circle cx="110" cy="160" r="9" fill="#00c2a8"/>
+   <g class="vb"><rect x="326" y="35" width="112" height="70" rx="18" fill="#12131a" stroke="url(#vg)" stroke-width="3"/><path d="M356 82 l26 -22 l26 22 v12 h-52z" stroke="#00c2a8" stroke-width="3.5" stroke-linejoin="round"/></g>
+   <g class="vb vb2"><rect x="326" y="125" width="112" height="70" rx="18" fill="#12131a" stroke="url(#vg)" stroke-width="3"/><rect x="361" y="142" width="42" height="26" rx="4" stroke="#00c2a8" stroke-width="3.5"/><path d="M372 180h20" stroke="#00c2a8" stroke-width="3.5" stroke-linecap="round"/></g>
+   <g class="vb vb3"><rect x="326" y="215" width="112" height="70" rx="18" fill="#12131a" stroke="url(#vg)" stroke-width="3"/><circle cx="382" cy="250" r="15" stroke="#00c2a8" stroke-width="3.5"/><circle cx="382" cy="250" r="5" fill="#ff5d8f" class="vled"/></g>
+  </svg></div>
+  <div class="vbody"><span class="cat">Own venture · Founder</span><h3>SM Digital Network</h3><p>FTTH broadband, ONT/OLT setup, CCTV, networking, CATV and computer services for homes and businesses.</p><div class="tags"><span>FTTH</span><span>CCTV</span><span>CATV</span><span>Networking</span><span>PC &amp; Laptop</span></div><span class="btn p">Talk to me <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+ </a>
+</div></section>
+
+<style>
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sc{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:24px;padding:28px;transition:transform .25s,box-shadow .25s}
+.sc:hover{transform:translate(-5px,-5px);box-shadow:8px 8px 0 var(--ind)}
+.sc:nth-child(3n+2):hover{box-shadow:8px 8px 0 var(--teal)}
+.sc:nth-child(3n):hover{box-shadow:8px 8px 0 var(--pink)}
+.sc .ic{width:54px;height:54px;border-radius:16px;background:var(--ind);display:grid;place-items:center;margin-bottom:20px;transition:transform .35s}
+.sc:nth-child(3n+2) .ic{background:var(--teal)}.sc:nth-child(3n) .ic{background:var(--pink)}
+.sc:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.sc svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sc h3{font-size:1.1rem;margin-bottom:14px}
+.sc ul{list-style:none;display:grid;gap:8px;font-size:.93rem;color:var(--mute)}
+.sc li{display:flex;gap:10px;align-items:center}
+.sc li::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--ink);flex:none;transform:rotate(45deg)}
+@media (max-width:960px){.sg{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.sg{grid-template-columns:1fr}}
+</style>
+<section class="s" id="skills" style="padding-top:60px"><div class="wrap">
+ <div class="hd rv"><div><small>03 / skills</small><h2>What I install, set up and fix</h2></div></div>
+ <div class="sg">
+  <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg></div><h3>FTTH Installation</h3><ul><li>Fibre drop &amp; splicing</li><li>Optical power testing</li><li>Router &amp; Wi-Fi setup</li></ul></article>
+  <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 12.5h.01M11 12.5h.01M15 12.5h2M8 8V5M16 8V5"/></svg></div><h3>ONT &amp; OLT Configuration</h3><ul><li>ONT activation &amp; VLAN</li><li>OLT / PON configuration</li><li>Fault finding &amp; repair</li></ul></article>
+  <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 8l12-4 3 6-12 4z"/><path d="M10 13l-2 6M18 10l3 1"/></svg></div><h3>CCTV Surveillance</h3><ul><li>Site survey &amp; design</li><li>Camera &amp; cable installation</li><li>Remote mobile access</li></ul></article>
+  <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5l-6 5M12 11.5l6 5"/></svg></div><h3>Networking</h3><ul><li>Switch, router &amp; AP setup</li><li>Cat6 &amp; patch panel</li><li>Network security basics</li></ul></article>
+  <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 3l4 5 4-5"/></svg></div><h3>CATV &amp; RF Cable Work</h3><ul><li>CATV connection &amp; set-top setup</li><li>RG6 / coaxial laying</li><li>Splitters &amp; signal checking</li></ul></article>
+  <article class="sc rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Computer Hardware &amp; Software</h3><ul><li>Repair, SSD &amp; RAM upgrades</li><li>Windows &amp; software install</li><li>Virus removal &amp; backup</li></ul></article>
+ </div>
+</div></section>
+
+<style>
+.jr{display:grid;grid-template-columns:1fr 1fr;gap:24px;position:relative}
+.ed{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:24px;padding:30px 28px;transition:transform .3s,box-shadow .3s}
+.ed:hover{transform:translate(-5px,-5px);box-shadow:8px 8px 0 var(--teal)}
+.ed .n{font-family:var(--disp);font-weight:900;font-size:3rem;color:transparent;-webkit-text-stroke:1.5px var(--ink);line-height:1;margin-bottom:14px}
+.ed small{font-family:var(--mono);font-weight:600;font-size:.76rem;color:var(--ind);text-transform:uppercase;letter-spacing:.08em}
+.ed h3{font-size:1.2rem;margin:8px 0}
+.ed p{color:var(--mute);font-size:.96rem}
+@media (max-width:760px){.jr{grid-template-columns:1fr}}
+</style>
+<section class="s" id="journey" style="padding-top:60px"><div class="wrap">
+ <div class="hd rv"><div><small>04 / journey</small><h2>Where I studied</h2></div></div>
+ <div class="jr">
+  <div class="ed rv"><div class="n">01</div><small>University</small><h3>Tamil Nadu Open University</h3><p>BCA.</p></div>
+  <div class="ed rv"><div class="n">02</div><small>Diploma</small><h3>Tamilnadu Government Polytechnic College</h3><p>Computer Science Engineering Diploma.</p></div>
+ </div>
+</div></section>
+
+<style>
+.ct{background:var(--ink);color:#fff;border-radius:34px;padding:60px;display:grid;grid-template-columns:1fr 1.05fr;gap:50px;position:relative;overflow:hidden}
+.ct::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(79,70,255,.6),transparent 65%);animation:dr 9s ease-in-out infinite alternate}
+@keyframes dr{to{transform:translate(-70px,60px)}}
+.ct>*{position:relative;z-index:1}
+.ct small{font-family:var(--mono);font-weight:600;font-size:.82rem;color:var(--teal)}
+.ct h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:900;margin:12px 0 18px}
+.ct .intro{color:#b8bbd6;max-width:440px}
+.big{display:inline-flex;align-items:center;gap:12px;margin-top:26px;font-family:var(--disp);font-weight:700;font-size:clamp(.95rem,1.8vw,1.15rem);word-break:break-all;border-bottom:2px solid var(--teal);padding-bottom:6px}
+.copy{margin-left:6px;font-family:var(--body);font-size:.78rem;font-weight:700;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:99px;padding:5px 12px;cursor:pointer}
+.copy:hover{background:rgba(255,255,255,.12)}
+.info{list-style:none;margin-top:30px;display:grid;gap:14px;color:#d6d8ec}
+.info li{display:flex;gap:14px;align-items:center}
+.info i{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);display:grid;place-items:center}
+.info svg{width:19px;height:19px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.soc a{padding:9px 16px;border-radius:99px;border:1.5px solid rgba(255,255,255,.28);font-size:.85rem;font-weight:700;transition:background .2s,color .2s,transform .2s}
+.soc a:hover{background:#fff;color:var(--ink);transform:translateY(-3px)}
+.form{background:#fff;color:var(--ink);border-radius:24px;padding:34px;display:grid;gap:16px;align-content:start}
+.form h3{font-size:1.3rem}
+.form label{display:block;font-size:.82rem;font-weight:700;margin-bottom:6px;color:#33374c}
+.form input,.form textarea{width:100%;font:inherit;font-size:.96rem;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:#fafbff;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.form textarea{min-height:120px;resize:vertical}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--ind);box-shadow:0 0 0 4px rgba(79,70,255,.16)}
+.form .btn{justify-content:center;width:100%}
+.stt{font-size:.9rem;font-weight:600;min-height:1.4em}
+.stt.ok{color:#0a8f7e}.stt.no{color:#c4264f}
+.wa{display:none;background:#25d366;color:#06381b;border-color:#25d366;justify-content:center}
+.wa.show{display:inline-flex}
+@media (max-width:900px){.ct{grid-template-columns:1fr;padding:34px 22px}.form{padding:24px 20px}}
+</style>
+<section class="s" id="contact" style="padding-top:60px"><div class="wrap">
+ <div class="ct rv">
+  <div>
+   <small>05 / contact</small>
+   <h2>Let's build something good.</h2>
+   <p class="intro">Tell me about your website or idea. I reply quickly and will suggest the best way to build it.</p>
+   <a class="big" href="mailto:thirunalkumar121@gmail.com">thirunalkumar121@gmail.com</a><button class="copy" id="copy" type="button">Copy</button>
+   <ul class="info">
+    <li><i><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></i><a href="tel:+916381681334">+91 63816 81334</a></li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i>Manamadurai, Tamil Nadu, India</li>
+   </ul>
+   <div class="soc">
+    <a href="https://github.com/Thirunal">GitHub</a>
+    <a href="https://www.instagram.com/mr_tk_67/">Instagram</a>
+    <a href="https://twitter.com/thirunal_kumar">Twitter</a>
+    <a href="https://www.facebook.com/profile.php?id=100082227086789">Facebook</a>
+    <a href="https://www.snapchat.com/add/thirukmp">Snapchat</a>
+    <a href="https://wa.me/916381681334">WhatsApp</a>
+   </div>
+  </div>
+  <form class="form" id="qf" novalidate>
+   <h3>Send a message</h3>
+   <div><label for="nm">Name</label><input type="text" id="nm" name="name" autocomplete="name" placeholder="Your name"></div>
+   <div><label for="em">Email address</label><input type="email" id="em" name="email" autocomplete="email" placeholder="you@example.com"></div>
+   <div><label for="ms">Your message</label><textarea id="ms" name="message" placeholder="Tell me about your project..."></textarea></div>
+   <button class="btn p" type="submit" id="send">Send message <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+   <div class="stt" id="stt" role="status" aria-live="polite"></div>
+   <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Send on WhatsApp instead</a>
+  </form>
+ </div>
+</div></section>
+
+<style>
+footer{padding:34px 0 50px}
+.ft{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.88rem;color:var(--mute);border-top:2px solid var(--ink);padding-top:22px}
+.ft b{font-family:var(--disp);color:var(--ink)}
+</style>
+<footer><div class="wrap"><div class="ft"><span><b>Thirunal Kumar</b> · Founder, SM Digital Network</span><span>© 2026 · Manamadurai, Tamil Nadu</span></div></div></footer>
+
+<script>
+(function(){
+ var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+ var mq=$("#mq");mq.innerHTML+=mq.innerHTML;
+
+ // reveal below-the-fold items only
+ var rv=$$(".rv");
+ rv.forEach(function(el,i){var r=el.getBoundingClientRect();if(r.top>innerHeight*.95){el.classList.add("hid");el.style.transitionDelay=((i%3)*90)+"ms"}});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove("hid");io.unobserve(e.target);}})},{threshold:.15});
+ rv.forEach(function(el){io.observe(el)});
+ setTimeout(function(){$$(".rv.hid").forEach(function(el){el.classList.remove("hid")})},4000);
+
+ // active nav
+ var links=$$(".pill a.l"),map={};
+ links.forEach(function(a){map[a.getAttribute("href")]=a});
+ var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove("on")});var a=map["#"+e.target.id];if(a)a.classList.add("on")}})},{rootMargin:"-45% 0px -50% 0px"});
+ ["about","work","skills","journey","contact"].forEach(function(id){var s=document.getElementById(id);if(s)so.observe(s)});
+
+ // cursor glow
+ var g=$("#glow"),h=$("#top");
+ if(!rm&&matchMedia("(hover:hover)").matches)h.addEventListener("pointermove",function(e){var r=h.getBoundingClientRect();g.style.setProperty("--gx",(e.clientX-r.left-260)+"px");g.style.setProperty("--gy",(e.clientY-r.top-260)+"px")});
+
+ // progress bar
+ var pg=$("#prog");function sp(){var d=document.documentElement;pg.style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+"%"}addEventListener("scroll",sp,{passive:true});sp();
+ // cursor ring + code window tilt
+ if(!rm&&matchMedia("(hover:hover)").matches){
+  var cu=$("#cur"),cx=0,cy=0,tx=0,ty=0;
+  addEventListener("pointermove",function(e){tx=e.clientX;ty=e.clientY;cu.classList.add("on");var t=e.target.closest&&e.target.closest("a,button,.sc,.ed");cu.classList.toggle("big",!!t)});
+  document.addEventListener("pointerleave",function(){cu.classList.remove("on")});
+  (function lp(){cx+=(tx-cx)*.18;cy+=(ty-cy)*.18;cu.style.transform="translate("+cx+"px,"+cy+"px)";requestAnimationFrame(lp)})();
+  var cw=$(".codew"),wn=$(".win");
+  cw.addEventListener("pointermove",function(e){var r=cw.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;wn.style.transform="perspective(900px) rotateY("+(x*14)+"deg) rotateX("+(-y*14)+"deg)"});
+  cw.addEventListener("pointerleave",function(){wn.style.transform=""});
+ }
+ // copy email
+ var cb=$("#copy");
+ cb.addEventListener("click",function(){
+  var t="thirunalkumar121@gmail.com";
+  var done=function(){cb.textContent="Copied";setTimeout(function(){cb.textContent="Copy"},1600)};
+  try{navigator.clipboard.writeText(t).then(done,function(){cb.textContent="Select text"})}catch(e){cb.textContent="Select text"}
+ });
+
+ // contact form: tries your Formspree form, falls back to WhatsApp
+ var f=$("#qf"),st=$("#stt"),wa=$("#wa"),send=$("#send");
+ function waLink(){var t="Hello Thirunal, I'm "+($("#nm").value.trim()||"a visitor")+".\n"+($("#ms").value.trim()||"I'd like to talk about a website.")+($("#em").value.trim()?"\nEmail: "+$("#em").value.trim():"");wa.href="https://wa.me/916381681334?text="+encodeURIComponent(t)}
+ f.addEventListener("input",waLink);waLink();
+ f.addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=$("#nm").value.trim(),m=$("#em").value.trim(),s=$("#ms").value.trim();
+  st.className="stt";wa.classList.remove("show");
+  if(!n||!/^\S+@\S+\.\S+$/.test(m)||!s){st.className="stt no";st.textContent="Please add your name, a valid email and a message.";return}
+  send.disabled=true;st.textContent="Sending...";
+  var fd=new FormData();fd.append("name",n);fd.append("email",m);fd.append("message",s);
+  fetch("https://formspree.io/f/xgebelya",{method:"POST",body:fd,headers:{Accept:"application/json"}}).then(function(r){
+   if(r.ok){st.className="stt ok";st.textContent="Thanks "+n+", your message was sent.";f.reset();waLink()}
+   else throw new Error("no")
+  }).catch(function(){st.className="stt no";st.textContent="Couldn't send from here. Use WhatsApp instead.";wa.classList.add("show")}).then(function(){send.disabled=false});
+ });
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
-
 </html>
